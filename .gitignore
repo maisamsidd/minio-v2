@@ -1,0 +1,34 @@
+# Binaries
+minio
+*.exe
+*.out
+*.bin
+
+# Build outputs
+build/
+dist/
+release/
+tmp/
+
+# Go build cache
+*.test
+*.cover
+*.prof
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Docker temporary files
+*.tar
+*.gz
